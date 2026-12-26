@@ -264,3 +264,23 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+doc_events = {
+    "Purchase Invoice": {
+        "on_submit": "my_custom.purchase.update_receipts",
+        "on_cancel": "my_custom.purchase.update_receipts",
+    }
+}
+
+doc_events = {
+    "Purchase Invoice": {
+        "on_submit": "my_custom.purchase.update_receipts",
+        "on_cancel": "my_custom.purchase.update_receipts",
+    }
+}
+
+fixtures = [
+    {"dt": "Workflow", "filters": [["name", "=", "PR Approval"]]},
+    {"dt": "Workflow State", "filters": [["name", "in", ["Draft", "Pending Approval", "Approved"]]]},
+    {"dt": "Workflow Action Master", "filters": [["name", "in", ["Send for Approval", "Approve", "Reject"]]]},
+]
