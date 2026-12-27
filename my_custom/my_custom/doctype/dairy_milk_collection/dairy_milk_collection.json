@@ -12,6 +12,7 @@
   "shift",
   "litres",
   "fat_percentage",
+  "snf",
   "rate_per_litre",
   "amount",
   "purchase_receipt"
@@ -75,12 +76,17 @@
    "no_copy": 1,
    "options": "Purchase Receipt",
    "read_only": 1
+  },
+  {
+   "fieldname": "snf",
+   "fieldtype": "Float",
+   "label": "SNF"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-12-27 20:18:40.033090",
+ "modified": "2026-12-27 20:43:15.999975",
  "modified_by": "Administrator",
  "module": "My Custom",
  "name": "Dairy Milk Collection",
