@@ -1,0 +1,98 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:MILK-{YYYY}-{#####}",
+ "creation": "2026-12-27 09:51:08.048144",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_nmhw",
+  "farmer",
+  "date",
+  "shift",
+  "litres",
+  "fat_percentage",
+  "rate_per_litre",
+  "amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_nmhw",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "farmer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Farmer",
+   "options": "Supplier",
+   "reqd": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Select",
+   "label": "Shift",
+   "options": "Morning\nEvening"
+  },
+  {
+   "fieldname": "litres",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Litres",
+   "reqd": 1
+  },
+  {
+   "fieldname": "fat_percentage",
+   "fieldtype": "Float",
+   "label": "Fat Percentage",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rate_per_litre",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Rate per litre",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-27 10:37:02.537747",
+ "modified_by": "Administrator",
+ "module": "My Custom",
+ "name": "Dairy Milk Collection",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
