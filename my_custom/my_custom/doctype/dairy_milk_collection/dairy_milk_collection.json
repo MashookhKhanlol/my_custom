@@ -65,6 +65,7 @@
    "fieldname": "amount",
    "fieldtype": "Currency",
    "label": "Amount",
+   "options": "Company:company:default_currency",
    "read_only": 1
   },
   {
@@ -79,7 +80,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-12-27 19:45:24.694594",
+ "modified": "2026-12-27 20:18:40.033090",
  "modified_by": "Administrator",
  "module": "My Custom",
  "name": "Dairy Milk Collection",
