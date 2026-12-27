@@ -70,7 +70,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-12-27 10:37:02.537747",
+ "modified": "2026-12-27 11:36:39.603808",
  "modified_by": "Administrator",
  "module": "My Custom",
  "name": "Dairy Milk Collection",
@@ -86,6 +86,17 @@
    "read": 1,
    "report": 1,
    "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Milk Collector",
    "share": 1,
    "write": 1
   }
