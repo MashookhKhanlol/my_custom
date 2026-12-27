@@ -13,7 +13,8 @@
   "litres",
   "fat_percentage",
   "rate_per_litre",
-  "amount"
+  "amount",
+  "purchase_receipt"
  ],
  "fields": [
   {
@@ -65,12 +66,20 @@
    "fieldtype": "Currency",
    "label": "Amount",
    "read_only": 1
+  },
+  {
+   "fieldname": "purchase_receipt",
+   "fieldtype": "Link",
+   "label": "Purchase Receipt",
+   "no_copy": 1,
+   "options": "Purchase Receipt",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-12-27 11:36:39.603808",
+ "modified": "2026-12-27 19:45:24.694594",
  "modified_by": "Administrator",
  "module": "My Custom",
  "name": "Dairy Milk Collection",

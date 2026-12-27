@@ -21,3 +21,63 @@ class DairyMilkCollection(Document):
         rate_per_fat = flt(frappe.db.get_single_value("Milk Rate Settings", "rate_per_fat"))
         self.rate_per_litre = flt(self.fat_percentage) * rate_per_fat
         self.amount = flt(self.litres) * self.rate_per_litre
+
+
+@frappe.whitelist(methods=["POST"])
+def make_purchase_receipt(name):
+    entry = frappe.get_doc("Dairy Milk Collection", name, for_update=True)
+    entry.check_permission("write")
+
+    if entry.purchase_receipt:
+        frappe.throw(f"Receipt {entry.purchase_receipt} already exists")
+
+    warehouse = frappe.db.get_value(
+        "Warehouse", {"warehouse_name": "Main Store", "is_group": 0}, ["name", "company"], as_dict=True
+    )
+    if not warehouse:
+        frappe.throw("Create a warehouse named Main Store first")
+
+    receipt = frappe.get_doc({
+        "doctype": "Purchase Receipt",
+        "supplier": entry.farmer,
+        "company": warehouse.company,
+        "items": [{
+            "item_code": "MILK",
+            "qty": entry.litres,
+            "rate": entry.rate_per_litre,
+            "warehouse": warehouse.name,
+        }],
+    }).insert()
+
+    entry.db_set("purchase_receipt", receipt.name)
+    return receipt.name
+
+
+@frappe.whitelist(methods=["POST"])
+def make_purchase_receipt(name):
+    entry = frappe.get_doc("Dairy Milk Collection", name, for_update=True)
+    entry.check_permission("write")
+
+    if entry.purchase_receipt:
+        frappe.throw(f"Receipt {entry.purchase_receipt} already exists")
+
+    warehouse = frappe.db.get_value(
+        "Warehouse", {"warehouse_name": "Main Store", "is_group": 0}, ["name", "company"], as_dict=True
+    )
+    if not warehouse:
+        frappe.throw("Create a warehouse named Main Store first")
+
+    receipt = frappe.get_doc({
+        "doctype": "Purchase Receipt",
+        "supplier": entry.farmer,
+        "company": warehouse.company,
+        "items": [{
+            "item_code": "MILK",
+            "qty": entry.litres,
+            "rate": entry.rate_per_litre,
+            "warehouse": warehouse.name,
+        }],
+    }).insert()
+
+    entry.db_set("purchase_receipt", receipt.name)
+    return receipt.name

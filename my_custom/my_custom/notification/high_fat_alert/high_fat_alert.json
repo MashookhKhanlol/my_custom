@@ -1,0 +1,34 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "System Notification",
+ "condition": "doc.fat_percentage > 8",
+ "creation": "2026-12-27 12:23:27.332241",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Dairy Milk Collection",
+ "enabled": 1,
+ "event": "New",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "<p>Add your message here</p>\n",
+ "message_type": "Markdown",
+ "modified": "2026-12-27 12:34:46.994057",
+ "modified_by": "Administrator",
+ "module": "My Custom",
+ "name": "High Fat Alert",
+ "notification_message": "{{ doc.farmer }} has fat {{ doc.fat_percentage }}. Please check.",
+ "notification_title": "High fat in {{ doc.name }}",
+ "notification_type": "Alert",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "condition": "",
+   "receiver_by_document_field": "",
+   "receiver_by_role": "System Manager"
+  }
+ ],
+ "send_system_notification": 0,
+ "send_to_all_assignees": 0
+}

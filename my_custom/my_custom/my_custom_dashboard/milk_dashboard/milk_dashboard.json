@@ -1,0 +1,25 @@
+{
+ "cards": [
+  {
+   "card": "Today's Litres"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "Daily Milk Litres",
+   "width": "Half"
+  }
+ ],
+ "creation": "2026-12-27 12:05:22.589582",
+ "dashboard_name": "Milk Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-12-27 12:05:22.589582",
+ "modified_by": "Administrator",
+ "module": "My Custom",
+ "name": "Milk Dashboard",
+ "owner": "Administrator"
+}
